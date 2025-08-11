@@ -1,0 +1,45 @@
+# GNGD Data Pipeline Requirements
+# Requirements for downloading, processing, and mapping German Natural Gas Data
+
+# Web scraping and browser automation
+undetected-chromedriver>=3.5.0
+selenium>=4.0.0
+
+# HTTP requests and web content handling
+requests>=2.28.0
+
+# Data processing and analysis
+pandas>=1.5.0
+
+# Date and time handling (built into Python)
+# datetime - built-in module
+
+# File system operations (built into Python)
+# pathlib - built-in module
+# os - built-in module
+
+# JSON processing (built into Python)
+# json - built-in module
+
+# Process execution and system interaction (built into Python)
+# subprocess - built-in module
+# sys - built-in module
+
+# Regular expressions (built into Python)
+# re - built-in module
+
+# Time operations (built into Python)
+# time - built-in module
+
+# Type hints (built into Python 3.5+)
+# typing - built-in module
+
+# Optional: For better performance and additional features
+numpy>=1.21.0
+
+# Optional: For enhanced CSV handling
+# Note: pandas already includes robust CSV functionality
+
+# Development and debugging (optional)
+# ipython>=8.0.0
+# jupyter>=1.0.0
